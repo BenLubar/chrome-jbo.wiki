@@ -1,0 +1,1 @@
+Published Google Chrome extension - [https://chrome.google.com/webstore/detail/lojban-glosser/lejkcnphlcfljgidgfmahkbgcmkihpcl](https://chrome.google.com/webstore/detail/lojban-glosser/lejkcnphlcfljgidgfmahkbgcmkihpcl)
